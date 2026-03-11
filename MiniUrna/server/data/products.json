@@ -1,0 +1,51 @@
+{
+    "keychains": [
+        {
+            "id": 2,
+            "name": "Heart Keychain",
+            "price": 129,
+            "category": "Crochet Keychains",
+            "description": "A cute crochet heart keychain — handmade with love for someone special.",
+            "image": "https://images.unsplash.com/photo-1582562124811-c09040d0a901?w=400&q=80"
+        },
+        {
+            "id": 3,
+            "name": "Octopus Keychain",
+            "price": 199,
+            "category": "Crochet Keychains",
+            "description": "An adorable mini octopus keychain with tiny tentacles, crocheted by hand.",
+            "image": "https://images.unsplash.com/photo-1617992877577-7e89eb8ef4f1?w=400&q=80"
+        },
+        {
+            "id": 4,
+            "name": "Flower Keychain",
+            "price": 179,
+            "category": "Crochet Keychains",
+            "description": "A beautiful crocheted flower keychain to brighten up your everyday carry.",
+            "image": "https://images.unsplash.com/photo-1490750967868-88aa4f44baee?w=400&q=80"
+        }
+    ],
+    "clips": [
+        {
+            "id": 5,
+            "name": "Rose Crochet Clip",
+            "price": 99,
+            "category": "Crochet Clips",
+            "description": "A dainty rose clip handmade with soft yarn, great for hair or as a bag charm.",
+            "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&q=80"
+        },
+        {
+            "id": 6,
+            "name": "Butterfly Crochet Clip",
+            "price": 119,
+            "category": "Crochet Clips",
+            "description": "A whimsical butterfly clip crocheted by hand — minimal and aesthetic.",
+            "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80"
+        }
+    ],
+    "featured": [
+        2,
+        3,
+        5
+    ]
+}
